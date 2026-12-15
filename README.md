@@ -7,7 +7,7 @@ markintux
 $ cat profile.json
 {
   "role":     "AI Product Engineer",
-  "founder":  ["Byte Livre", "Bargi"],
+  "founder":  ["Bargi"],
   "since":    2007,
   "location": "Brazil — Remote"
 }
