@@ -66,7 +66,7 @@ ai-product-engineering-lab/  applied AI engineering experiments
 $ cat contact.txt
 WhatsApp   -> wa.me/5516981083578
 LinkedIn   -> linkedin.com/in/marcos-vinicius-campez
-Links      -> markintux.me
+Site       -> markintux.dev
 Studio     -> bytelivre.net
 Product    -> bargi.com.br
  
