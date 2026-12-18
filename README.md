@@ -1,74 +1,44 @@
-# @markintux
- 
-```
-$ whoami
-markintux
- 
-$ cat profile.json
-{
-  "role":     "AI Product Engineer",
-  "founder":  ["Bargi"],
-  "since":    2007,
-  "location": "Brazil — Remote"
-}
- 
-$ cat philosophy.txt
-AI does not remove engineering.
-It moves it upstream: to the spec, to the tests, to the gates.
- 
-$ ./what-i-do.sh
--> Turn ideas into products that reach production
--> Build SaaS from zero to deploy
--> Engineer the loop: AI agents that ship code under mechanical gates
- 
-$ cat method.json
-{
-  "harness":       "in-house AI agent orchestration (mktux-harness)",
-  "approach":      "Loop Engineering",
-  "process":       "Spec-Driven Development, automated tests gating every phase",
-  "memory":        "persistent agent memory (Mem0) - recall before implementing,
-                    record decisions after shipping",
-  "observability": "OpenTelemetry + Grafana on the agent loop itself",
-  "agnostic":      ["any LLM", "any stack"]
-}
- 
-$ cat shipped.json
-{
-  "bargi":      "Cashless multi-tenant SaaS for bars and pubs - NFC/QR wallet,
-                 immutable ledger, keeps selling offline",
-  "wterras":    "Rural real estate platform",
-  "byte-livre": "Digital businesses end to end - brand, platform, AI Engineering"
-}
- 
-$ cat stack.json
-{
-  "languages":    ["PHP", "TypeScript", "Python"],
-  "core":         ["Laravel", "Node"],
-  "databases":    ["MySQL", "PostgreSQL", "SQLite"],
-  "frontend":     ["JavaScript", "TailwindCSS", "Alpine.js"],
-  "infra":        ["Linux", "Docker", "Nginx", "CI/CD", "Git"],
-  "cloud":        ["AWS", "Azure", "Google Cloud", "DigitalOcean",
-                   "Hostinger", "Cloudflare"],
-  "architecture": ["System Design", "Multi-tenant SaaS", "REST APIs",
-                   "Event-driven", "Queue Systems", "Webhooks"],
-  "billing":      ["Stripe", "Mercado Pago", "ASAAS", "NFC-e"],
-  "ai":           ["Claude Code", "Codex CLI", "OpenRouter", "AI SDK (Laravel)",
-                   "Mem0", "OpenTelemetry", "Grafana"],
-  "exploring":    ["RAG", "Vector Search (pgvector)"]
-}
- 
-$ ls ./open-source
-mktux-harness/               spec -> phases -> autonomous execution, four mechanical gates
-claude-codex-otel/           local observability for AI coding agents
-mktux-backup/                automated backups for servers and databases
-ai-product-engineering-lab/  applied AI engineering experiments
- 
-$ cat contact.txt
-WhatsApp   -> wa.me/5516981083578
-LinkedIn   -> linkedin.com/in/marcos-vinicius-campez
-Site       -> markintux.dev
-Studio     -> bytelivre.net
-Product    -> bargi.com.br
- 
-$ █
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="markintux.dev — AI automation and custom systems for small and medium businesses" src="assets/banner-light.png">
+</picture>
+
+Hi, I'm Marcos. I build AI automations and custom systems for small and medium-sized businesses, so repetitive work runs on its own, connected to the tools the company already uses.
+
+### What I build
+
+- WhatsApp customer service that checks real stock and prices
+- Scheduling and reminders
+- Quotes built from the company's own price list
+- Quote follow-up and payment collection
+- Automated reports and system integrations
+- Custom systems
+- AI consulting and training for teams
+
+### In production
+
+- **[Bargi](https://bargi.com.br)** — bar and pub management with digital tabs, prepaid credit and loyalty. In daily use since 2014.
+- **[Relevio](https://relevio.com.br)** — personalized 3D-printed race frames, with live preview, online checkout and QR code authentication.
+
+### How I build
+
+- **Spec first.** Every project starts as a written spec, split into short phases the client approves one at a time.
+- **Agents with gates.** AI agents write code inside my own harness, and nothing moves forward until tests and automated checks pass.
+- **Memory and observability.** Agents keep context across sessions, and every run is traced and measured.
+- **Original code.** No prefab blocks glued together: systems the client owns and can grow.
+
+### Open source
+
+- **[mktux-harness](https://github.com/markintux/mktux-harness)** — AI agent orchestration: spec → phases → autonomous execution with mechanical gates
+- **[claude-codex-otel](https://github.com/markintux/claude-codex-otel)** — local observability stack for AI coding agents
+- **[x-cleaner](https://github.com/markintux/x-cleaner)** — CLI to bulk-delete your X history, published on npm
+- **[mktux-backup](https://github.com/markintux/mktux-backup)** — automated backups for servers and databases
+- **[ai-product-engineering-lab](https://github.com/markintux/ai-product-engineering-lab)** — my AI testing lab
+
+### Let's talk
+
+Want to see where automation fits in your business? Start with a free 30-minute diagnosis.
+
+[markintux.dev](https://markintux.dev) · [WhatsApp](https://wa.me/5516981083578) · [LinkedIn](https://www.linkedin.com/in/marcos-vinicius-campez) · [Instagram](https://www.instagram.com/markintuxdev)
+
+<sub>Based in Batatais, Brazil · working with companies across Brazil</sub>
